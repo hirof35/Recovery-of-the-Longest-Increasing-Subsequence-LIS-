@@ -1,1 +1,1 @@
-# Recovery-of-the-Longest-Increasing-Subsequence-LIS-
+# Recovery of the Longest Increasing Subsequence (LIS)
